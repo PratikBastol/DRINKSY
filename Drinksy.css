@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}body {
+    background-color: black;
+}
+
+
+.Banner{
+    background-color:black;
+    color: gold;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+
+}
+.logo-banner{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 60%;
+    list-style: none;
+    display: none;
+}
+.logoimg{
+    width: 80px;
+    height: 35px;
+}
+
+
+.nav-btn{
+    display: flex;
+    justify-content: space-between;
+    width: 20%;
+}
+.after-nav{
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    padding: 10px;
+}
+.span1{
+    margin: 10px;
+    color: gold;
+}
+.after-nav span{
+    color: gold;
+}
+.after-nav h2{
+    color: aliceblue;margin: 10px;
+}
+.after-nav p{
+    color: aliceblue;
+        margin: 10px;
+
+}
+.after-nav1-btn{
+    background-color: gold;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px;
+}
+.after-nav1-btn:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+.after-nav2 img{
+    width: 100%;
+    height: auto;
+}
+.after-img{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+}
+.view-all{
+    color: gold;
+}
+.view-all:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+.div-category {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: black;
+}
+.category-img {
+    height: 150px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    background-color: rgba(35, 36, 37, 0.634);
+
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    overflow: hidden;
+}
+.category-img img {
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.category-img span {
+    color: whitesmoke;
+    font-size:18px;
+}
+.discount-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: black;
+    border: 1px solid gold;
+    margin: 10px;
+    border-radius: 40px;
+}
+.discountdiv-left{
+color: white;  
+padding: 10px;
+}
+.discountdiv-left p{
+color: whitesmoke;
+}
+.discountdiv-left span{
+    color: gold;
+}
+
+
+
+.discount-div img{
+    width: 90%;
+}
+
+
